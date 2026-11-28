@@ -1,0 +1,53 @@
+.ytais-hidden {
+  display: none !important;
+}
+
+.ytais-watch-banner {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 12px 0 16px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(128, 128, 128, 0.35);
+  background: var(--yt-spec-raised-background, rgba(0, 0, 0, 0.06));
+  color: var(--yt-spec-text-primary, #0f0f0f);
+  font: 14px/1.4 "YouTube Noto", Roboto, Arial, sans-serif;
+}
+
+.ytais-watch-banner strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 15px;
+}
+
+.ytais-watch-banner p {
+  margin: 0 0 12px;
+  color: var(--yt-spec-text-secondary, #606060);
+}
+
+.ytais-watch-banner .ytais-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ytais-watch-banner button {
+  cursor: pointer;
+  border: 1px solid rgba(128, 128, 128, 0.4);
+  border-radius: 18px;
+  padding: 8px 14px;
+  background: var(--yt-spec-badge-chip-background, rgba(0, 0, 0, 0.05));
+  color: inherit;
+  font: inherit;
+}
+
+html[dark] .ytais-watch-banner,
+html[darker-dark-theme] .ytais-watch-banner {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+#player.ytais-player-blocked,
+ytd-player.ytais-player-blocked,
+#movie_player.ytais-player-blocked {
+  display: none !important;
+}

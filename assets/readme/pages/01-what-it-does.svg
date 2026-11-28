@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="498.00" viewBox="0 0 1200 498.00" role="img" aria-labelledby="what-it-does-t what-it-does-d">
+  <title id="what-it-does-t">What it does</title>
+  <desc id="what-it-does-d">Hide YouTube videos that carry the official Made with AI / altered-content disclosure.</desc>
+  <defs>
+    <linearGradient id="what-it-does-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0d1017"/><stop offset="1" stop-color="#1a1730"/>
+    </linearGradient>
+    <pattern id="what-it-does-grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#ffffff" stroke-opacity=".028"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="498.00" rx="28" fill="url(#what-it-does-bg)"/>
+  <rect width="1200" height="498.00" rx="28" fill="url(#what-it-does-grid)"/>
+  <circle cx="1070" cy="90" r="220" fill="#69e8ad" opacity=".045"/>
+  <circle cx="120" cy="398.00" r="200" fill="#b39aff" opacity=".04"/>
+  <rect x="46" y="46" width="6" height="58" rx="3" fill="#69e8ad"/>
+  <text x="72" y="66" fill="#69e8ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="750" letter-spacing="2.8">GUIDE  ·  01</text>
+  <text x="72" y="112.7" fill="#ffffff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="39">What it does</text>
+  <text x="1148" y="108" fill="#69e8ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="74" font-weight="800" text-anchor="end" opacity=".12">01</text>
+  <line x1="46" y1="200" x2="1154" y2="200" stroke="#252c3d"/>
+  <text x="72" y="164" fill="#9aa3b5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16.5">Strip the Made with AI clutter from your feed — using YouTube’s own disclosure, nothing else.</text>
+  <rect x="46" y="232" width="1108" height="238" rx="20" fill="#161b28" stroke="#252c3d" stroke-width="1"/>
+  <text x="78" y="268" fill="#69e8ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="750" letter-spacing="2.2">FEATURES</text>
+  <rect x="78" y="285.00" width="7" height="7" rx="3.5" fill="#69e8ad"/>
+<text x="100" y="292.00" fill="#c9cfdd" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17">Hides AI-labeled cards on Home, Search, Related, playlists, and Shorts shelves</text>
+<rect x="78" y="317.00" width="7" height="7" rx="3.5" fill="#69e8ad"/>
+<text x="100" y="324.00" fill="#c9cfdd" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17">On a watch / Shorts page, pauses playback and offers a one-click override</text>
+<rect x="78" y="349.00" width="7" height="7" rx="3.5" fill="#69e8ad"/>
+<text x="100" y="356.00" fill="#c9cfdd" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17">Toggle on/off from the toolbar popup; keeps a local hidden count</text>
+<rect x="78" y="381.00" width="7" height="7" rx="3.5" fill="#69e8ad"/>
+<text x="100" y="388.00" fill="#c9cfdd" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17">Never classifies from titles, thumbnails, or channel vibes</text>
+</svg>

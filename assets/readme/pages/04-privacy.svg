@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="498.00" viewBox="0 0 1200 498.00" role="img" aria-labelledby="privacy-t privacy-d">
+  <title id="privacy-t">Privacy</title>
+  <desc id="privacy-d">No accounts, analytics, or third-party servers — storage and cache stay on device.</desc>
+  <defs>
+    <linearGradient id="privacy-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0d1017"/><stop offset="1" stop-color="#1a1730"/>
+    </linearGradient>
+    <pattern id="privacy-grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#ffffff" stroke-opacity=".028"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="498.00" rx="28" fill="url(#privacy-bg)"/>
+  <rect width="1200" height="498.00" rx="28" fill="url(#privacy-grid)"/>
+  <circle cx="1070" cy="90" r="220" fill="#ffce73" opacity=".045"/>
+  <circle cx="120" cy="398.00" r="200" fill="#b39aff" opacity=".04"/>
+  <rect x="46" y="46" width="6" height="58" rx="3" fill="#ffce73"/>
+  <text x="72" y="66" fill="#ffce73" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="750" letter-spacing="2.8">GUIDE  ·  04</text>
+  <text x="72" y="112.7" fill="#ffffff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="39">Privacy</text>
+  <text x="1148" y="108" fill="#ffce73" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="74" font-weight="800" text-anchor="end" opacity=".12">04</text>
+  <line x1="46" y1="200" x2="1154" y2="200" stroke="#252c3d"/>
+  <text x="72" y="164" fill="#9aa3b5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16.5">Runs entirely in your browser. The only remote calls are the ones YouTube already makes for itself.</text>
+  <rect x="46" y="232" width="1108" height="238" rx="20" fill="#161b28" stroke="#252c3d" stroke-width="1"/>
+  <text x="78" y="268" fill="#ffce73" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="750" letter-spacing="2.2">LOCAL ONLY</text>
+  <rect x="78" y="285.00" width="7" height="7" rx="3.5" fill="#ffce73"/>
+<text x="100" y="292.00" fill="#c9cfdd" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17">No accounts, analytics SDKs, or third-party trackers</text>
+<rect x="78" y="317.00" width="7" height="7" rx="3.5" fill="#ffce73"/>
+<text x="100" y="324.00" fill="#c9cfdd" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17">Settings and the verdict cache stay in browser.storage.local</text>
+<rect x="78" y="349.00" width="7" height="7" rx="3.5" fill="#ffce73"/>
+<text x="100" y="356.00" fill="#c9cfdd" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17">Network traffic is only to youtube.com (disclosure lookups)</text>
+<rect x="78" y="381.00" width="7" height="7" rx="3.5" fill="#ffce73"/>
+<text x="100" y="388.00" fill="#c9cfdd" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17">Nothing is uploaded to an UnslopYT server — there isn’t one</text>
+</svg>

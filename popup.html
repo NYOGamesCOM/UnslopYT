@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UnslopYT</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>UnslopYT</h1>
+      <p>Hides videos YouTube labels as Made with AI.</p>
+    </header>
+
+    <label class="toggle">
+      <input type="checkbox" id="enabled" />
+      <span>Hide AI-labeled videos</span>
+    </label>
+
+    <div class="stat">
+      <span>Hidden (all time)</span>
+      <strong id="count">0</strong>
+    </div>
+
+    <p class="note">
+      Only official YouTube disclosures are used — unlabeled AI still shows up.
+    </p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

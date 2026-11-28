@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="498.00" viewBox="0 0 1200 498.00" role="img" aria-labelledby="limits-t limits-d">
+  <title id="limits-t">Limits</title>
+  <desc id="limits-d">Only official YouTube AI disclosures are filtered; unlabeled AI still appears.</desc>
+  <defs>
+    <linearGradient id="limits-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0d1017"/><stop offset="1" stop-color="#1a1730"/>
+    </linearGradient>
+    <pattern id="limits-grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#ffffff" stroke-opacity=".028"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="498.00" rx="28" fill="url(#limits-bg)"/>
+  <rect width="1200" height="498.00" rx="28" fill="url(#limits-grid)"/>
+  <circle cx="1070" cy="90" r="220" fill="#ff8f8f" opacity=".045"/>
+  <circle cx="120" cy="398.00" r="200" fill="#b39aff" opacity=".04"/>
+  <rect x="46" y="46" width="6" height="58" rx="3" fill="#ff8f8f"/>
+  <text x="72" y="66" fill="#ff8f8f" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="750" letter-spacing="2.8">GUIDE  ·  05</text>
+  <text x="72" y="112.7" fill="#ffffff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="39">Limits</text>
+  <text x="1148" y="108" fill="#ff8f8f" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="74" font-weight="800" text-anchor="end" opacity=".12">05</text>
+  <line x1="46" y1="200" x2="1154" y2="200" stroke="#252c3d"/>
+  <text x="72" y="164" fill="#9aa3b5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16.5">Honest boundaries so the extension doesn’t over-promise.</text>
+  <rect x="46" y="232" width="1108" height="238" rx="20" fill="#161b28" stroke="#252c3d" stroke-width="1"/>
+  <text x="78" y="268" fill="#ff8f8f" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="750" letter-spacing="2.2">KNOW BEFORE YOU INSTALL</text>
+  <rect x="78" y="285.00" width="7" height="7" rx="3.5" fill="#ff8f8f"/>
+<text x="100" y="292.00" fill="#c9cfdd" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17">YouTube only labels some AI content — unlabeled slop still shows</text>
+<rect x="78" y="317.00" width="7" height="7" rx="3.5" fill="#ff8f8f"/>
+<text x="100" y="324.00" fill="#c9cfdd" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17">YouTube markup and disclosure wording change; selectors may need updates</text>
+<rect x="78" y="349.00" width="7" height="7" rx="3.5" fill="#ff8f8f"/>
+<text x="100" y="356.00" fill="#c9cfdd" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17">Innertube checks force English (hl: en) so phrase matching stays stable</text>
+<rect x="78" y="381.00" width="7" height="7" rx="3.5" fill="#ff8f8f"/>
+<text x="100" y="388.00" fill="#c9cfdd" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17">Fail-open: a lookup error never hides a video by accident</text>
+</svg>
